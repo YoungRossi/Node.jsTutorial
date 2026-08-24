@@ -1,0 +1,12 @@
+{
+  "name": "node.jstutorial",
+  "version": "1.0.0",
+  "description": "Node.js Crash Course",
+  "license": "ISC",
+  "author": "Ross",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
